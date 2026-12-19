@@ -50,3 +50,4 @@ Manage the Astro website in the `site/` directory for this repository.
 - Always say what action you took.
 - If the site is running, include the exact URL to open.
 - If you used a PID, mention it.
+When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
