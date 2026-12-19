@@ -30,6 +30,7 @@ when no ref was supplied. Do not create or edit workflows unless requested.
   for execution gates; never bypass a gate or retry authorization failures.
 - Use `gh aw` for authoring and compilation; `copilot` is a separate runtime.
   Compile Markdown workflows before Actions can execute them.
+- Do not compile workflows unless the user explicitly requests compilation.
 - Bash is enabled by default; do not restrict commands unnecessarily.
 - When dispatch is permitted and human-validated, prefer `gh aw run` over
   `gh workflow run`; this grants no authorization.
