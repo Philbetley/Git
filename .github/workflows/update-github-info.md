@@ -13,6 +13,7 @@ permissions:
 strict: true
 engine:
   id: copilot
+  model: claude-sonnet-5.5
   copilot-sdk: true
 tools:
   edit: true
