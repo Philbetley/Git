@@ -45,4 +45,3 @@ Edit only `site/content/github-info.md`. If there are no useful, sufficiently su
 
 When the page changes, use the configured `create-pull-request` safe output to open a non-draft pull request against `main` and request review from Mona (`mona`). Summarize the practical changes and link their sources in the pull request description. Never write directly to `main`.
 
-When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
